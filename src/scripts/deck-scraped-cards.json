@@ -1,0 +1,1922 @@
+[
+  {
+    "cardNo": "BP05-025EN",
+    "name": "Disciple of Usurpation",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Omen",
+      "Thief"
+    ],
+    "cost": 3,
+    "attack": 3,
+    "defense": 2,
+    "cardText": "Storm.\nStrike: Each opponent puts the top card of their deck into their cemetery. Then, if there are at least 10 cards in opponents' cemeteries, give this follower [attack] +2.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP05/BP05-025EN.png"
+  },
+  {
+    "cardNo": "BP11-018EN",
+    "name": "Nahtnaught, Cursed Queen",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Wasteland",
+      "Commander"
+    ],
+    "cost": 4,
+    "attack": 3,
+    "defense": 5,
+    "cardText": "[fanfare]  Search your deck for a 1-cost [swordcraft]  card, put it into your EX area, then shuffle.\n[act]  [cost00] : Select an enemy follower on the field and engage it. It becomes Boxed until the end of its controller's next turn. Activate only once per turn. (Boxed followers lose all abilities and don't refresh during the start phase.)",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-018EN.png"
+  },
+  {
+    "cardNo": "BP11-P07EN",
+    "name": "Naht's Henchman",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Wasteland",
+      "Officer"
+    ],
+    "cost": 1,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "This card costs 1 less to play from the EX area if there's a Nahtnaught, Cursed Queen on your field.\n----------\n[fanfare]  If there's a Nahtnaught, Cursed Queen on your field, draw a card.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP11-SL04EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-P07EN.png"
+  },
+  {
+    "cardNo": "BP14-018EN",
+    "name": "Taketsumi, Aconite Paladin",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Commander"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 3,
+    "cardText": "[adv]  [cost04] , banish this: You may summon a Taketsumi, Creator of Paradise from your evolve deck. Activate only if there are at least 5 Festive cards or at least 10 [swordcraft]  cards in your cemetery.\n[fanfare]  Draw a card. Discard a card. Put a Glittering Gold token into your EX area.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-019EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-018EN.png"
+  },
+  {
+    "cardNo": "BP14-022EN",
+    "name": "Jiemon, Thief Lord",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Commander",
+      "Thief"
+    ],
+    "cost": 4,
+    "attack": 3,
+    "defense": 4,
+    "cardText": "[evolve]  [cost01] : Evolve this.\nEach other Festive follower on your field has Storm.\n[fanfare]  Put a Glittering Gold token into your EX area.",
+    "keywords": [
+      "fanfare",
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-023EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-022EN.png",
+    "evolvesTo": "BP14-023EN"
+  },
+  {
+    "cardNo": "BP14-025EN",
+    "name": "Hero of the Hunt",
+    "type": "base",
+    "cardType": "spell",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Commander"
+    ],
+    "cost": 3,
+    "attack": null,
+    "defense": null,
+    "cardText": "Select an enemy follower on the field. Deal it 5 damage, put a Glittering Gold token into your EX area, and, if there are at least 5 Festive cards or at least 10 [swordcraft]  cards in your cemetery, search your deck for a Taketsumi, Aconite Paladin, summon it, then shuffle.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-018EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-025EN.png"
+  },
+  {
+    "cardNo": "BP14-026EN",
+    "name": "Masterful Musician",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Thief"
+    ],
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "[evolve]  [cost01] : Evolve this.\n[fanfare]  Put a Glittering Gold token into your EX area. If there's a Jiemon, Thief Lord on your field, give your leader [defense] +3.",
+    "keywords": [
+      "fanfare",
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-022EN",
+      "BP14-023EN",
+      "BP14-027EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-026EN.png",
+    "evolvesTo": "BP14-027EN"
+  },
+  {
+    "cardNo": "BP14-030EN",
+    "name": "Front Desk Frog",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Thief",
+      "Beast"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[evolve]  [cost01] : Evolve this.\n[fanfare]  Put a Glittering Gold token into your EX area. If there's a Jiemon, Thief Lord on your field, evolve this.",
+    "keywords": [
+      "fanfare",
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-022EN",
+      "BP14-023EN",
+      "BP14-031EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-030EN.png",
+    "evolvesTo": "BP14-031EN"
+  },
+  {
+    "cardNo": "BP14-034EN",
+    "name": "Night on the Town",
+    "type": "base",
+    "cardType": "spell",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Commander",
+      "Thief"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Choose 1. (1) Select an enemy follower on the field. Deal it 2 damage and put a Glittering Gold token into your EX area. (2) Select an enemy follower on the field and, if there are at least 3 Festive cards in your EX area, deal it 4 damage.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-034EN.png"
+  },
+  {
+    "cardNo": "BP14-035EN",
+    "name": "Haggler's Gambit",
+    "type": "base",
+    "cardType": "spell",
+    "class": "sword",
+    "traits": [
+      "Merchant"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "This costs 1 less to play if there are at least 3 cards in your EX area named Glittering Gold.\n----------\nDraw a card. Put a Glittering Gold token into your EX area.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-035EN.png"
+  },
+  {
+    "cardNo": "BP14-115EN",
+    "name": "Stay in Paradise",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Festive"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Look at the top 4 cards of your deck. You may put a Festive card from among them into your EX area. Put the rest on the bottom of your deck in any order.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-115EN.png"
+  },
+  {
+    "cardNo": "BP14-118EN",
+    "name": "Torchbearing Guide",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Festive",
+      "Mercenary"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 3,
+    "cardText": "[fanfare]  Put a Festive card from your hand into your EX area: Draw a card. If there are at least 3 Festive cards in your EX area, give this [attack] +1/[defense] +1.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-118EN.png"
+  },
+  {
+    "cardNo": "BP16-022EN",
+    "name": "Ginne, Bewitching Courtesan",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Festive"
+    ],
+    "cost": 2,
+    "attack": 3,
+    "defense": 2,
+    "cardText": "[fanfare]  Choose up to 2. If there's a Jiemon, Thief Lord on your field, choose up to 3 instead. (1) Select an enemy follower on the field and engage it. It doesn't refresh during its controller's next start phase. (2) Draw a card. Put a card from your hand on the top or bottom of your deck. (3) Put 2 Glittering Gold tokens into your EX area.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-022EN",
+      "BP14-023EN",
+      "BP16-T15EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-022EN.png"
+  },
+  {
+    "cardNo": "SDD02-006EN",
+    "name": "Leod, the Crescent Blade",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Assassin"
+    ],
+    "cost": 2,
+    "attack": 1,
+    "defense": 3,
+    "cardText": "[evolve]  [cost02] : Evolve this.\nWhile this is reserved on your field, it has Intimidate and Aura. (Followers with Intimidate can't be attacked.)\nAt the start of your end phase, select an enemy follower on the field and deal it 1 damage.",
+    "keywords": [
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "SDD02-007EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/SDD02/SDD02-006EN.png",
+    "evolvesTo": "SDD02-007EN"
+  },
+  {
+    "cardNo": "BP14-019EN",
+    "name": "Taketsumi, Creator of Paradise",
+    "type": "base",
+    "cardType": "follower",
+    "specialType": "advanced",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Commander"
+    ],
+    "cost": 4,
+    "attack": 5,
+    "defense": 6,
+    "cardText": "[fanfare]  Summon 2 Sootspawn tokens.\n[act]  [engage] : Select an enemy follower on the field. Deal 5 damage to it and 3 damage to its leader.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-018EN",
+      "BP14-T01EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-019EN.png"
+  },
+  {
+    "cardNo": "BP14-023EN",
+    "name": "Jiemon, Thief Lord Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Commander",
+      "Thief"
+    ],
+    "cost": null,
+    "attack": 4,
+    "defense": 5,
+    "cardText": "Each other Festive follower on your field has Storm.\nOn Evolve - Banish 2 cards named Glittering Gold from your EX area: Look at the top 5 cards of your deck. You may put a Festive card that costs 3 or less from among them into your EX area. It costs 3 less to play this turn. Put the rest on the bottom of your deck in any order.\n[act]  [cost01] : Play this follower's On Evolve ability.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-022EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-023EN.png",
+    "evolvesFrom": "BP14-022EN"
+  },
+  {
+    "cardNo": "BP14-027EN",
+    "name": "Masterful Musician Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Thief"
+    ],
+    "cost": null,
+    "attack": 4,
+    "defense": 4,
+    "cardText": "Whenever a Glittering Gold token is put into your EX area, select an enemy follower on the field. Deal 3 damage to it and 1 damage to its leader.\nOn Evolve - Put a Glittering Gold token into your EX area.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-026EN",
+      "BP14-T02EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-027EN.png",
+    "evolvesFrom": "BP14-026EN"
+  },
+  {
+    "cardNo": "BP14-031EN",
+    "name": "Front Desk Frog Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Thief",
+      "Beast"
+    ],
+    "cost": null,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "On Evolve - Select an enemy follower on the field. Deal it 2 damage and, if there are at least 3 Festive cards in your EX area, draw a card.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP14-030EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-031EN.png",
+    "evolvesFrom": "BP14-030EN"
+  },
+  {
+    "cardNo": "SDD02-007EN",
+    "name": "Leod, the Crescent Blade Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "sword",
+    "traits": [
+      "Assassin"
+    ],
+    "cost": null,
+    "attack": 2,
+    "defense": 4,
+    "cardText": "While this is reserved on your field, it has Intimidate and Aura. (Cards with Aura can't be selected for enemy spells or abilities.)\nOn Evolve - Select an enemy leader or enemy follower on the field and deal it 2 damage.\nAt the start of your end phase, select an enemy follower on the field and deal it 1 damage.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "SDD02-006EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/SDD02/SDD02-007EN.png",
+    "evolvesFrom": "SDD02-006EN"
+  },
+  {
+    "cardNo": "PR-173EN",
+    "name": "Aenea, Amethyst Rebel",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 4,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[fanfare]  Search your deck for a Machina follower that costs 3 or less, summon it, then shuffle your deck.\n[lastwords]  Give your leader [defense] +2.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/PR/PR-173EN.png"
+  },
+  {
+    "cardNo": "PR-358EN",
+    "name": "Mechagun Wielder",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Machina",
+      "Mercenary"
+    ],
+    "cost": 1,
+    "attack": 1,
+    "defense": 2,
+    "cardText": "[fanfare]  Put an Assembly Droid or Repair Mode token into your EX area.\n[lastwords]  Discard a Machina card: Draw a card.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "PR-170EN",
+      "PR-171EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/PR/PR-358EN.png"
+  },
+  {
+    "cardNo": "BP07-075EN",
+    "name": "Alpha Drive",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Choose one of the following. (1) Select a Machina follower in your cemetery and add it to your hand. (2) Select a Mono, Garnet Rebel in your cemetery and summon it.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-069EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP07/BP07-075EN.png"
+  },
+  {
+    "cardNo": "BP07-P22EN",
+    "name": "Nicola, Forbidden Strength",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Departed"
+    ],
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "[evolve]  [cost01] : Evolve this follower.\n[fanfare]  Bury the top 2 cards of your deck.",
+    "keywords": [
+      "fanfare",
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-P23EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP07/BP07-P22EN.png",
+    "evolvesTo": "BP07-077EN"
+  },
+  {
+    "cardNo": "BP11-075EN",
+    "name": "Dead to Rights",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[act]  Banish this card and an Iceschillendrig, Gilded Autocrat from your cemetery: Select an enemy follower on the field and engage it.\n----------\n[quick]\nSelect an enemy follower on the field and give it [attack] -2/[defense] -2.",
+    "keywords": [
+      "quick"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP11-069EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-075EN.png"
+  },
+  {
+    "cardNo": "BP12-075EN",
+    "name": "Friends Forever",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Necromancer",
+      "Demon"
+    ],
+    "cost": 5,
+    "attack": null,
+    "defense": null,
+    "cardText": "Select up to 2 Machina followers that cost a total of 5 or less in your cemetery and summon them.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP12/BP12-075EN.png"
+  },
+  {
+    "cardNo": "BP12-082EN",
+    "name": "Roly-Poly Mk I",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": 1,
+    "defense": 3,
+    "cardText": "Ward.\nWhile there's an Aenea, Amethyst Rebel on your field, if this follower would take more than 1 damage, it takes 1 instead.\n[act]  [cost01] : Summon this card from your cemetery. Give it [attack] +1 and \"[lastwords]  Banish this card.\" Activate only if there's an Aenea, Amethyst Rebel on your field.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-072EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP12/BP12-082EN.png"
+  },
+  {
+    "cardNo": "BP17-077EN",
+    "name": "Aenea, Creative Amethyst",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 2,
+    "attack": 1,
+    "defense": 1,
+    "cardText": "[evolve]  [cost01] : Evolve this.",
+    "keywords": [
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP17-078EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-077EN.png",
+    "evolvesTo": "BP17-078EN"
+  },
+  {
+    "cardNo": "BP17-079EN",
+    "name": "Nicola, Enduring Steward",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Departed"
+    ],
+    "cost": 2,
+    "attack": 1,
+    "defense": 2,
+    "cardText": "While there's another Machina follower on your field, this has Rush and Bane.\n[fanfare]  If this wasn't put onto the field from hand, give it Assail.\n[lastwords]  Discard 2 Machina cards: Put this into its owner's EX area and give it \"This costs 1 less to play.\"",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-079EN.png"
+  },
+  {
+    "cardNo": "BP17-080EN",
+    "name": "Steeled Hopes",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Choose 1. (1) Search your deck for a Machina follower, reveal it, add it to your hand, then shuffle. (2) [cost06] : Search your deck for a Machina follower that costs 4 or less, a Machina follower that costs 3 or less, and a Machina follower that costs 2 or less, summon them, then shuffle.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-080EN.png"
+  },
+  {
+    "cardNo": "BP17-083EN",
+    "name": "Roly-Poly Mk II",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 2,
+    "attack": 1,
+    "defense": 3,
+    "cardText": "Ward.\n[fanfare]  Look at the top 2 cards of your deck. You may reveal a Machina card from among them and add it to your hand. Bury the rest.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-083EN.png"
+  },
+  {
+    "cardNo": "BP17-113EN",
+    "name": "Hoverboard Mercenary",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Machina",
+      "Mercenary"
+    ],
+    "cost": 2,
+    "attack": 1,
+    "defense": 1,
+    "cardText": "[evolve]  [cost01] : Evolve this.\n[fanfare]  Summon an Assembly Droid token. Put a Repair Mode token into your EX area.",
+    "keywords": [
+      "fanfare",
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP17-114EN",
+      "BP17-T17EN",
+      "BP17-T18EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-113EN.png",
+    "evolvesTo": "BP17-114EN"
+  },
+  {
+    "cardNo": "BP07-SL13EN",
+    "name": "Mono, Garnet Rebel",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 2,
+    "attack": 3,
+    "defense": 2,
+    "cardText": "[evolve]  [cost01] : Evolve this follower. Activate only if there are 5 Machina followers on your field.\n[act]  Banish 2 Machina cards from your cemetery: Summon an Assembly Droid token. Activate only once per turn.",
+    "keywords": [
+      "evolve"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-SL14EN",
+      "BP07-T01EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP07/BP07-SL13EN.png",
+    "evolvesTo": "BP07-U05EN"
+  },
+  {
+    "cardNo": "BP12-SL22EN",
+    "name": "Garnet Waltz",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon",
+      "Vampire"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Choose one. (1) Deal 2 damage to each enemy leader and 1 damage to your own. (2) Summon an Assembly Droid token. Put an Assembly Droid token into your EX area. If there's a Mono, Garnet Rebel on your field, summon the second token instead.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-SL13EN",
+      "BP07-SL14EN",
+      "BP12-T10EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP12/BP12-SL22EN.png"
+  },
+  {
+    "cardNo": "BP17-SL20EN",
+    "name": "Mono, Immortal Garnet",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": 3,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[fanfare]  Summon an Assembly Droid token.\nStrike - Select an enemy follower on the field and deal it damage equal to the number of other Machina followers on your field.\n[act]  [cost00] : Give this [attack] +1/[defense] +1 and Storm. Activate only if there are 5 Machina followers on your field, and only once per turn.",
+    "keywords": [
+      "fanfare"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP17-T17EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-SL20EN.png"
+  },
+  {
+    "cardNo": "SDD05-012EN",
+    "name": "Dead to Rights",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[act]  Banish this and an Iceschillendrig, Gilded Autocrat from your cemetery: Select an enemy follower on the field and engage it.\n----------\n[quick]\nSelect an enemy follower on the field and give it [attack] -2/[defense] -2.",
+    "keywords": [
+      "quick"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "SDD05-003EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/SDD05/SDD05-012EN.png",
+    "reprintOf": "BP11-075EN"
+  },
+  {
+    "cardNo": "BP07-077EN",
+    "name": "Nicola, Forbidden Strength Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Departed"
+    ],
+    "cost": null,
+    "attack": 4,
+    "defense": 4,
+    "cardText": "On Evolve - Select a Machina card that costs 2 or less in your cemetery and put it into your EX area. It costs 2 less to play this turn.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-076EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP07/BP07-077EN.png",
+    "evolvesFrom": "BP07-P22EN"
+  },
+  {
+    "cardNo": "BP07-U05EN",
+    "name": "Mono, Garnet Rebel Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": null,
+    "attack": 5,
+    "defense": 4,
+    "cardText": "Storm.\n[act]  [cost02] , banish an Alpha Drive from your cemetery: Give each Machina follower on your field [attack] +2/[defense] +2 and Rush. Activate only once per turn.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP07-069EN",
+      "BP07-075EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP07/BP07-U05EN.png",
+    "evolvesFrom": "BP07-SL13EN"
+  },
+  {
+    "cardNo": "BP17-078EN",
+    "name": "Aenea, Creative Amethyst Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "abyss",
+    "traits": [
+      "Machina",
+      "Demon"
+    ],
+    "cost": null,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "On Evolve - Search your deck for a Roly-Poly Mk II, summon it, then shuffle.\nOn Super-Evolve - Select a Machina card in your cemetery and put it into your EX area. It costs 3 less to play this turn.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP17-077EN",
+      "BP17-083EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-078EN.png",
+    "evolvesFrom": "BP17-077EN"
+  },
+  {
+    "cardNo": "BP17-114EN",
+    "name": "Hoverboard Mercenary Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "specialType": "evolved",
+    "class": "neutral",
+    "traits": [
+      "Machina",
+      "Mercenary"
+    ],
+    "cost": null,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "On Evolve - Summon an Assembly Droid token. Put a Repair Mode token into your EX area.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [
+      "BP17-113EN",
+      "BP17-T17EN",
+      "BP17-T18EN"
+    ],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-114EN.png",
+    "evolvesFrom": "BP17-113EN"
+  },
+  {
+    "cardNo": "BP14-T01EN",
+    "name": "Sootspawn TOKEN",
+    "type": "token",
+    "cardType": "follower",
+    "specialType": "token",
+    "class": "sword",
+    "traits": [
+      "Festive"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "Ward.\n[lastwords]  Select an enemy follower on the field and deal it 2 damage.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-T01EN.png"
+  },
+  {
+    "cardNo": "BP14-T02EN",
+    "name": "Glittering Gold TOKEN",
+    "type": "token",
+    "cardType": "spell",
+    "specialType": "token",
+    "class": "sword",
+    "traits": [
+      "Festive",
+      "Thief",
+      "Loot"
+    ],
+    "cost": 0,
+    "attack": null,
+    "defense": null,
+    "cardText": "[act]  [cost01] , banish this and 2 other cards named Glittering Gold from your EX area: Give your leader [defense] +1. Draw a card.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP14/BP14-T02EN.png"
+  },
+  {
+    "cardNo": "BP12-T10EN",
+    "name": "Assembly Droid TOKEN",
+    "type": "token",
+    "cardType": "follower",
+    "specialType": "token",
+    "class": "neutral",
+    "traits": [
+      "Machina"
+    ],
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "cardText": "[act]  [engage] , bury 3 Machina followers: Select an enemy follower on the field and deal it 5 damage.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP12/BP12-T10EN.png"
+  },
+  {
+    "cardNo": "BP17-T17EN",
+    "name": "Assembly Droid TOKEN",
+    "type": "token",
+    "cardType": "follower",
+    "specialType": "token",
+    "class": "neutral",
+    "traits": [
+      "Machina"
+    ],
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "cardText": "[act]  [engage] , bury 3 Machina followers: Select an enemy follower on the field and deal it 5 damage.",
+    "keywords": [],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-T17EN.png",
+    "reprintOf": "BP12-T10EN"
+  },
+  {
+    "cardNo": "BP17-T18EN",
+    "name": "Repair Mode TOKEN",
+    "type": "token",
+    "cardType": "spell",
+    "specialType": "token",
+    "class": "neutral",
+    "traits": [
+      "Machina"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[quick]\nGive your leader [defense] +1.",
+    "keywords": [
+      "quick"
+    ],
+    "rarity": "",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP17/BP17-T18EN.png"
+  },
+  {
+    "cardNo": "BP16-119EN",
+    "name": "Leah, Bellringer Angel",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 1,
+    "attack": 0,
+    "defense": 3,
+    "cardText": "Ward. [lastwords] Give your leader [defense]+1. Draw a card.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-119EN.png"
+  },
+  {
+    "cardNo": "BP09-137EN",
+    "name": "Fount of Angels",
+    "type": "base",
+    "cardType": "amulet",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[fanfare] Look at the top 3 cards of your deck. You may reveal an Angel or Fallen Angel card from among them and add it to your hand. Put the rest on the bottom of your deck in any order. [act] [engage], bury this card: Give your leader [defense]+1. Activate only if there are at least 2 Angel and/or Fallen Angel followers on your field.",
+    "keywords": [],
+    "rarity": "Bronze",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP09/BP09-137EN.png"
+  },
+  {
+    "cardNo": "BP01-159EN",
+    "name": "Bellringer Angel",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 1,
+    "attack": 0,
+    "defense": 2,
+    "cardText": "[evolve][cost02]: Evolve this follower. Ward. [lastwords] Draw a card.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP01/BP01-159EN.png",
+    "evolvesTo": "BP01-160EN"
+  },
+  {
+    "cardNo": "BP01-160EN",
+    "name": "Bellringer Angel Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": null,
+    "attack": 0,
+    "defense": 2,
+    "cardText": "Ward. On Evolve: Select an enemy follower on the field and deal it 2 damage. [lastwords] Draw a card.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP01/BP01-160EN.png",
+    "evolvesFrom": "BP01-159EN"
+  },
+  {
+    "cardNo": "BP03-117EN",
+    "name": "Winged Inversion",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Angel",
+      "Fallen Angel"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Choose one of the following. (1) Discard an Angel follower: Select an enemy follower on the field and destroy it. (2) Discard a Fallen Angel follower: Give your leader [defense]+3. Draw a card.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP03/BP03-117EN.png"
+  },
+  {
+    "cardNo": "BP10-114EN",
+    "name": "Fallen Shot",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Fallen Angel"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Select an Angel follower in your cemetery and enemy follower on the field. Put them into their owners' EX areas.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP10/BP10-114EN.png"
+  },
+  {
+    "cardNo": "BP10-115EN",
+    "name": "One-Winged Traitor",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Fallen Angel"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[evolve] [cost01]: Evolve this follower. [fanfare] Look at the top card of your deck. If it's an Angel or Fallen Angel card, you may reveal it and add it to your hand.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP10/BP10-115EN.png",
+    "evolvesTo": "BP10-116EN"
+  },
+  {
+    "cardNo": "BP10-116EN",
+    "name": "One-Winged Traitor Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Fallen Angel"
+    ],
+    "cost": null,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "On Evolve - Select another Fallen Angel or Angel follower on your field and give it [attack]+1/[defense]+1.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP10/BP10-116EN.png",
+    "evolvesFrom": "BP10-115EN"
+  },
+  {
+    "cardNo": "BP14-108EN",
+    "name": "Glistering Angel",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[evolve] [cost01]: Evolve this. Ward. [fanfare] If there are at least 5 Angel cards in your cemetery, give your leader [defense]+2.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "",
+    "evolvesTo": "BP14-109EN"
+  },
+  {
+    "cardNo": "BP14-109EN",
+    "name": "Glistering Angel Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": null,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "Ward. On Evolve - Look at the top 4 cards of your deck. You may reveal an Angel or Fallen Angel card from among them and add it to your hand. Put the rest on the bottom of your deck in any order.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "",
+    "evolvesFrom": "BP14-108EN"
+  },
+  {
+    "cardNo": "BP12-106EN",
+    "name": "Seraphic Blade",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 2,
+    "attack": null,
+    "defense": null,
+    "cardText": "Choose one. (1) Select an enemy card that costs 2 or less on the field and destroy it. (2) [cost02]: Select an enemy card that costs 6 or less on the field and destroy it.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP09-126EN",
+    "name": "Paradise Vanguard",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 3,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[evolve] [cost01]: Evolve this follower. [fanfare] If there are at least 5 Angel cards in your cemetery, select an enemy follower on the field and banish it.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP09/BP09-126EN.png",
+    "evolvesTo": "BP09-127EN"
+  },
+  {
+    "cardNo": "BP09-127EN",
+    "name": "Paradise Vanguard Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": null,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "On Evolve - Select an enemy follower that costs 4 or less on the field and banish it.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP09/BP09-127EN.png",
+    "evolvesFrom": "BP09-126EN"
+  },
+  {
+    "cardNo": "BP06-112EN",
+    "name": "Clash of Heroes",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Arena"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "Select a follower on your field and an enemy follower on the field. Deal the first follower damage equal to the second's attack. Deal the second follower damage equal to the first's attack.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP06/BP06-112EN.png"
+  },
+  {
+    "cardNo": "BP14-110EN",
+    "name": "Angel's Blessing",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Angel"
+    ],
+    "cost": 3,
+    "attack": null,
+    "defense": null,
+    "cardText": "[quick] Give your leader [defense]+2. Draw 2 cards.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP10-121EN",
+    "name": "Corruption Guardian",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Fallen Angel"
+    ],
+    "cost": 5,
+    "attack": 3,
+    "defense": 6,
+    "cardText": "Ward. [fanfare] Discard an Angel or Fallen Angel card: Give your leader [defense]+3. Draw a card. Recover 2 play points.",
+    "keywords": [],
+    "rarity": "Bronze",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP10/BP10-121EN.png"
+  },
+  {
+    "cardNo": "BP09-020EN",
+    "name": "Spartacus",
+    "type": "base",
+    "cardType": "follower",
+    "class": "sword",
+    "traits": [
+      "Commander"
+    ],
+    "cost": 5,
+    "attack": 4,
+    "defense": 6,
+    "cardText": "Ward. At the start of your end phase, discard any number of cards and draw that many cards plus 1. Then, if there's 1 card or less in your deck, you win the game.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP09/BP09-020EN.png"
+  },
+  {
+    "cardNo": "BP16-113EN",
+    "name": "Olivia, Heroic Dark Angel",
+    "type": "base",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Fallen Angel"
+    ],
+    "cost": 5,
+    "attack": 4,
+    "defense": 4,
+    "cardText": "[evolve] [cost01]: Evolve this. Ward. [fanfare] Draw a card.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-113EN.png",
+    "evolvesTo": "BP16-114EN"
+  },
+  {
+    "cardNo": "BP16-114EN",
+    "name": "Olivia, Heroic Dark Angel Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "neutral",
+    "traits": [
+      "Fallen Angel"
+    ],
+    "cost": null,
+    "attack": 5,
+    "defense": 5,
+    "cardText": "Ward. On Evolve - Select an enemy follower on the field and deal it 5 damage. On Super-Evolve - Give your leader [defense]+3. Recover 3 play points.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-114EN.png",
+    "evolvesFrom": "BP16-113EN"
+  },
+  {
+    "cardNo": "BP13-107EN",
+    "name": "Planetary Fracture",
+    "type": "base",
+    "cardType": "spell",
+    "class": "neutral",
+    "traits": [
+      "Deity",
+      "Archfiend",
+      "Cutthroat"
+    ],
+    "cost": 8,
+    "attack": null,
+    "defense": null,
+    "cardText": "Banish each card on the field and in the EX area. Each player banishes the top 10 cards of their deck.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP01-116EN",
+    "name": "Soul Conversion",
+    "type": "base",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Departed"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[quick] Select a follower on your field. Destroy it and draw 2 cards.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP01/BP01-116EN.png"
+  },
+  {
+    "cardNo": "BP03-076EN",
+    "name": "Odile, Black Swan",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Fable"
+    ],
+    "cost": 5,
+    "attack": 6,
+    "defense": 4,
+    "cardText": "[fanfare] Deal 2 damage to each enemy leader and enemy follower on the field. Necrocharge (20): Give this follower Storm. Strike: Deal 2 damage to each enemy leader and enemy follower on the field.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP03/BP03-076EN.png"
+  },
+  {
+    "cardNo": "BP09-091EN",
+    "name": "Arcus, Spirited Manager",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Departed",
+      "Necromancer"
+    ],
+    "cost": 2,
+    "attack": 5,
+    "defense": 5,
+    "cardText": "This follower can't attack enemies. At the start of your main phase, Necrocharge (10) - Summon a Ghost token. [act] Bury another follower: Choose one of the following. Activate only once per turn. (1) Draw a card. (2) Summon 2 Ghost tokens. (3) Bury the top 2 cards of your deck.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP09/BP09-091EN.png"
+  },
+  {
+    "cardNo": "BP11-069EN",
+    "name": "Iceschillendrig, Gilded Autocrat",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": 5,
+    "attack": 5,
+    "defense": 5,
+    "cardText": "[evolve] [cost01]: Evolve this follower. [fanfare] If there's no Magitrain on your field, summon one. Whenever this card becomes engaged, each opponent discards a card.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-069EN.png"
+  },
+  {
+    "cardNo": "BP11-070EN",
+    "name": "Iceschillendrig, Gilded Autocrat Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": null,
+    "attack": 6,
+    "defense": 6,
+    "cardText": "On Evolve - Discard a card: Select 2 followers in your cemetery and add them to your hand. Whenever this card becomes engaged, each opponent discards a card. During your turn, whenever a player discards a card, select an enemy follower on the field and engage it.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-070EN.png"
+  },
+  {
+    "cardNo": "BP11-071EN",
+    "name": "Illganeau, Horror Astray",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "cardText": "[fanfare] Select a Wasteland follower that costs 3 or less in your cemetery. Necrocharge (10) - You may summon it. If you do, banish this card. [lastwords] Put this card into its owner's EX area. Bury the top card of your deck.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-071EN.png"
+  },
+  {
+    "cardNo": "BP11-074EN",
+    "name": "Greatpick Corpse",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed"
+    ],
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "[fanfare] Bury another card: Select an enemy follower on the field and deal it 4 damage. Once per turn, when a 1-cost token card you control leaves the field, summon a token of the same name.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-074EN.png"
+  },
+  {
+    "cardNo": "BP11-076EN",
+    "name": "Wretch",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": 3,
+    "attack": 3,
+    "defense": 2,
+    "cardText": "[evolve] [cost01]: Evolve this follower. Activate only if this follower was put onto the field from the cemetery. Rush. [lastwords] Summon a Bullet Bike token. Bury the top 2 cards of your deck.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-076EN.png"
+  },
+  {
+    "cardNo": "BP11-077EN",
+    "name": "Wretch Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed",
+      "Demon"
+    ],
+    "cost": null,
+    "attack": 4,
+    "defense": 3,
+    "cardText": "Storm. On Evolve - Select an enemy follower on the field and deal it 5 damage. [lastwords] Summon a Bullet Bike token. Bury the top 2 cards of your deck.",
+    "keywords": [],
+    "rarity": "Silver",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-077EN.png"
+  },
+  {
+    "cardNo": "BP11-T02EN",
+    "name": "Magitrain",
+    "type": "token",
+    "cardType": "amulet",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Mount"
+    ],
+    "cost": 5,
+    "attack": 4,
+    "defense": 5,
+    "cardText": "[act] [cost01], [engage] any number of followers that cost a total of 5 or more on your field: Maneuver this card. (For the rest of this turn, it becomes a follower with [attack]4/[defense]5.) Rush. Strike - Select an engaged enemy follower on the field. Destroy it and give your leader [defense]+2.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-T02EN.png"
+  },
+  {
+    "cardNo": "BP11-T04EN",
+    "name": "Bullet Bike",
+    "type": "token",
+    "cardType": "amulet",
+    "class": "neutral",
+    "traits": [
+      "Wasteland",
+      "Mount"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[act] Bury this card: Select a follower on your field. Give it Rush and, if it's a Wasteland follower, [attack]+1.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-T04EN.png"
+  },
+  {
+    "cardNo": "BP11-T05EN",
+    "name": "Arcane Personnel Carrier",
+    "type": "token",
+    "cardType": "amulet",
+    "class": "neutral",
+    "traits": [
+      "Wasteland",
+      "Mount"
+    ],
+    "cost": 1,
+    "attack": null,
+    "defense": null,
+    "cardText": "[act] Bury this card: Select a follower on your field. Give it Ward and, if it's a Wasteland follower, [defense]+1.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP11/BP11-T05EN.png"
+  },
+  {
+    "cardNo": "BP12-U05EN",
+    "name": "Gremory, Death Teller",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Demon"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 3,
+    "cardText": "Ward. [fanfare] Bury the top 2 cards of your deck. [act] [cost01]: Summon this card from your cemetery. Give it \"[lastwords] Banish this card.\" Activate only if there are at least 10 cards in your cemetery and no cards named Gremory, Death Teller on your field.",
+    "keywords": [],
+    "rarity": "Ultimate",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP13-077EN",
+    "name": "Chris, Beyond the Patch",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Departed",
+      "Cutthroat"
+    ],
+    "cost": 4,
+    "attack": 4,
+    "defense": 4,
+    "cardText": "[fanfare] Select an [abysscraft] follower not named Chris, Beyond the Patch that costs 5 or less in your cemetery. Necrocharge (10) - Summon it and give it Ward.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP14-070EN",
+    "name": "Itsurugi, Eager Admirer",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Festive",
+      "Demon",
+      "Beast"
+    ],
+    "cost": 2,
+    "attack": 3,
+    "defense": 2,
+    "cardText": "[adv] [cost04], banish this: You may summon an Itsurugi, Paradise's End from your evolve deck. Activate only if there are at least 5 Festive cards or at least 10 [abysscraft] cards in your cemetery. [fanfare] Put a Wolfling's Struggle token into your EX area.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP14-071EN",
+    "name": "Itsurugi, End of Paradise ADVANCED",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Festive",
+      "Demon",
+      "Beast"
+    ],
+    "cost": 4,
+    "attack": 6,
+    "defense": 5,
+    "cardText": "[fanfare] Select up to 3 enemy followers on the field. Deal 5 damage to one and 2 damage to the others. During your turn, whenever an enemy follower is put from the field into the cemetery, deal 1 damage to its leader and give your leader [defense]+1.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP14-T05EN",
+    "name": "Wolfling's Struggle",
+    "type": "token",
+    "cardType": "spell",
+    "class": "abyss",
+    "traits": [
+      "Festive",
+      "Demon",
+      "Beast"
+    ],
+    "cost": 0,
+    "attack": null,
+    "defense": null,
+    "cardText": "Select an enemy follower on the field. Deal it 1 damage, and you may discard a card. If you do, bury the top card of your deck.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": ""
+  },
+  {
+    "cardNo": "BP16-077EN",
+    "name": "Cerberus, Hellfire Unleashed",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Demon"
+    ],
+    "cost": 4,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "[fanfare] Summon a Mimi, Right Paw Hellhound and Coco, Left Paw Hellhound token. Necrocharge (10) - Give them Storm. [act] [engage], bury another follower: Select an enemy follower on the field and deal it 2 damage.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-077EN.png"
+  },
+  {
+    "cardNo": "BP16-080EN",
+    "name": "Gold Rush Ghost",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Wasteland",
+      "Departed"
+    ],
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "Storm. [fanfare] Choose 1. If this was put onto the field from the cemetery, choose up to 2 instead. (1) Summon an Arcane Personnel Carrier token. Give your leader [defense]+1. (2) Bury the top 2 cards of your deck. At the start of each opponent's end phase, bury this.",
+    "keywords": [],
+    "rarity": "Legendary",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-080EN.png"
+  },
+  {
+    "cardNo": "BP16-081EN",
+    "name": "Mukan, Shadowcrypt Ward",
+    "type": "base",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Necromancer",
+      "Demon"
+    ],
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "cardText": "[evolve] [cost01]: Evolve this.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-081EN.png"
+  },
+  {
+    "cardNo": "BP16-082EN",
+    "name": "Mukan, Shadowcrypt Ward Evolved",
+    "type": "evolved",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Necromancer",
+      "Demon"
+    ],
+    "cost": null,
+    "attack": 4,
+    "defense": 4,
+    "cardText": "Whenever a Departed follower is put onto your field, give your leader [defense]+1. On Evolve - Select a Departed follower in your cemetery that costs 3 or less and summon it. On Super-Evolve - Select a Departed follower in your cemetery that costs 3 or less. Summon it and give it Assail.",
+    "keywords": [],
+    "rarity": "Gold",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-082EN.png"
+  },
+  {
+    "cardNo": "BP16-T04EN",
+    "name": "Mimi, Right Paw Hellhound",
+    "type": "token",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[lastwords] Select an enemy follower on the field. Deal it 2 damage and bury the top card of your deck.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-T04EN.png"
+  },
+  {
+    "cardNo": "BP16-T05EN",
+    "name": "Coco, Left Paw Hellhound",
+    "type": "token",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Demon"
+    ],
+    "cost": 1,
+    "attack": 2,
+    "defense": 2,
+    "cardText": "[lastwords] Give your leader [defense]+2. Bury the top card of your deck.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-T05EN.png"
+  },
+  {
+    "cardNo": "BP16-T18EN",
+    "name": "Ghost",
+    "type": "token",
+    "cardType": "follower",
+    "class": "abyss",
+    "traits": [
+      "Departed"
+    ],
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "cardText": "Storm. At the start of your end phase, banish this.",
+    "keywords": [],
+    "rarity": "-",
+    "format": "Any",
+    "relatedCardNos": [],
+    "imgSrc": "/wordpress/wp-content/images/cardlist/BP16/BP16-T18EN.png"
+  }
+]

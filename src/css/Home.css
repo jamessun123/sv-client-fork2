@@ -1,0 +1,297 @@
+/* Hide scrollbars everywhere on the Home page (content stays scrollable by
+   touch/drag where needed — e.g. the deck carousel). Covers both axes. */
+.home-root,
+.home-root * {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* old IE/Edge */
+}
+.home-root::-webkit-scrollbar,
+.home-root *::-webkit-scrollbar {
+  display: none; /* WebKit (Chrome/Safari) */
+  width: 0;
+  height: 0;
+}
+
+/* Soft fade-in on page load */
+.home-root {
+  animation: homeFadeIn 0.5s ease both;
+}
+@keyframes homeFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Vignette over the wallpaper: darkens the top and bottom edges so the glass
+   panels and buttons read cleanly against busy art. Sits above non-positioned
+   content but is pointer-transparent. */
+.home-root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(4, 10, 18, 0.4) 0%,
+    rgba(4, 10, 18, 0) 25%,
+    rgba(4, 10, 18, 0) 65%,
+    rgba(4, 10, 18, 0.55) 100%
+  );
+  z-index: 0;
+}
+
+/* React Bits AnimatedList as the Active Games rows. The container flexes to
+   fill the board panel (which already caps height + hides overflow); the
+   default demo item chrome is stripped so the GameRow markup shows through,
+   and the scroll-edge gradients are recolored to the panel's glass. */
+.home-games-list.scroll-list-container {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.home-games-list .scroll-list {
+  max-height: none;
+  flex: 1;
+  min-height: 0;
+  padding: 0 1em 0.5em;
+}
+.home-games-list .animated-item {
+  margin-bottom: 0;
+}
+.home-games-list .item {
+  padding: 0;
+  margin-bottom: 0;
+  background: transparent;
+  border-radius: 8px;
+}
+.home-games-list .item.selected {
+  background: rgba(72, 171, 224, 0.08);
+}
+.home-games-list .top-gradient {
+  height: 28px;
+  background: linear-gradient(to bottom, rgba(10, 14, 20, 0.95), transparent);
+}
+.home-games-list .bottom-gradient {
+  height: 36px;
+  background: linear-gradient(to top, rgba(10, 14, 20, 0.95), transparent);
+}
+
+/* React Bits Carousel as the announcements board, themed to the page. The
+   outer carousel chrome is stripped (the glass panel already provides it);
+   the cards themselves get the dark-glass treatment. */
+.home-announce-carousel .carousel-container {
+  border: none;
+  background: transparent;
+  padding: 12px;
+}
+.home-announce-carousel .carousel-item {
+  background: rgba(16, 26, 40, 0.85);
+  border: 1px solid rgba(72, 171, 224, 0.3);
+}
+.home-announce-carousel .carousel-item-meta {
+  font-family: "Share Tech Mono", monospace;
+  color: #7da7bd;
+}
+.home-announce-carousel .carousel-item-title {
+  font-family: "Noto Serif JP", serif;
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+}
+.home-announce-carousel .carousel-item-description {
+  font-family: "Noto Serif JP", serif;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #c9d6dd;
+  margin: 0;
+}
+.home-announce-carousel .carousel-indicators {
+  width: auto;
+  gap: 8px;
+  padding: 0;
+  margin-top: 10px;
+}
+.home-announce-carousel .carousel-indicator.active {
+  background-color: #48abe0;
+}
+.home-announce-carousel .carousel-indicator.inactive {
+  background-color: rgba(72, 171, 224, 0.3);
+}
+
+/* Home title — React Bits GradientText, sized like the old logo block. The
+   glow is a drop-shadow filter (text-shadow can't reach the gradient-clipped
+   glyphs), and the component's default pointer cursor is reset since the
+   title isn't clickable. */
+.home-title.animated-gradient-text {
+  cursor: default;
+  filter: drop-shadow(0 8px 28px rgba(10, 175, 230, 0.45));
+}
+.home-title .text-content {
+  font-family: "Noto Serif JP", serif;
+  font-size: 76px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  line-height: 1.15;
+}
+
+/* JOIN ROOM as a React Bits StarBorder button, themed to the page. */
+.home-star-btn.star-border-container {
+  border: 0;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.home-star-btn .inner-content {
+  width: 260px;
+  box-sizing: border-box;
+  padding: 14px 0;
+  border-radius: 10px;
+  background: rgba(10, 14, 20, 0.85);
+  border: 1px solid rgba(72, 171, 224, 0.5);
+  color: #daf6ff;
+  font-family: "Noto Serif JP", serif;
+  font-weight: bold;
+  font-size: 17px;
+  letter-spacing: 0.16em;
+  text-indent: 0.16em;
+  transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+.home-star-btn:hover .inner-content {
+  background: rgba(72, 171, 224, 0.16);
+  box-shadow: 0 0 22px rgba(72, 171, 224, 0.45);
+}
+
+/* PLAY variant: keeps the primary gradient look inside the star border. */
+.home-star-btn-play.star-border-container {
+  border-radius: 12px;
+}
+.home-star-btn-play .inner-content {
+  width: 340px;
+  height: 76px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    rgba(18, 110, 178, 0.92) 0%,
+    rgba(72, 171, 224, 0.88) 100%
+  );
+  border: 1px solid rgba(140, 220, 255, 0.55);
+  box-shadow:
+    0 10px 30px rgba(10, 120, 180, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #eafaff;
+  font-size: 30px;
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  text-shadow: 0 2px 10px rgba(0, 40, 70, 0.6);
+}
+.home-star-btn-play:hover .inner-content {
+  background: linear-gradient(
+    135deg,
+    rgba(28, 132, 205, 0.95) 0%,
+    rgba(96, 192, 242, 0.92) 100%
+  );
+  box-shadow:
+    0 0 34px 6px rgba(72, 171, 224, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* Shared dark-glass text input (room code, display name) */
+.home-input {
+  color: #daf6ff;
+  background-color: rgba(10, 14, 20, 0.75);
+  border: 1px solid rgba(72, 171, 224, 0.5);
+  border-radius: 10px;
+  outline: none;
+  backdrop-filter: blur(6px);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.home-input::placeholder {
+  color: rgba(125, 167, 189, 0.8);
+}
+.home-input:focus {
+  border-color: rgba(140, 220, 255, 0.85);
+  box-shadow: 0 0 14px rgba(72, 171, 224, 0.45);
+}
+
+
+/* default styles */
+.LeaderContainerHome {
+  height: 100vh;
+  width: 50vw;
+}
+.LeaderImageHome {
+  width: 50vw;
+  min-width: 1000px;
+  bottom: 0%;
+}
+.cardHover {
+  width: 410px;
+  height: 600px;
+}
+
+.cardSizeInPreview {
+  aspect-ratio: 110 / 150;
+  max-height: 350px;
+}
+@media screen and (max-width: 2000px) {
+  .cardSizeInPreview {
+    aspect-ratio: 110 / 150;
+    max-height: 250px;
+  }
+}
+/* medium - tablet styles */
+@media screen and (max-width: 1600px) {
+  .cardHover {
+    width: 246px;
+    height: 360px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .LeaderImageHome {
+    animation: slidein infinite 1.5s ease-in-out alternate;
+  }
+}
+
+/* mobile leader character (centered, contained — no 1000px min-width) */
+.LeaderImageMobile {
+  height: 240px;
+  max-width: 92%;
+  width: auto;
+  object-fit: contain;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .LeaderImageMobile {
+    animation: floatbob infinite 1.6s ease-in-out alternate;
+  }
+}
+
+/* animations */
+@keyframes slidein {
+  from {
+    margin-top: 5vh;
+  }
+
+  to {
+    margin-top: 10vh;
+  }
+}
+
+/* transform-based bob: floats the mobile leader without shifting layout below */
+@keyframes floatbob {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(6px);
+  }
+}
